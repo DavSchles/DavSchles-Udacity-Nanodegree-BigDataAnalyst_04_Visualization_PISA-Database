@@ -1,0 +1,31 @@
+# --- Python & Jupyter ---
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- Environments ---
+.venv/
+env/
+venv/
+ENV/
+# Anaconda environments
+conda-env/
+.conda/
+
+# --- Data Handling ---
+data/raw/pisa2012.csv
+data/processed/pisa2012_light.csv
+
+# --- System Files ---
+.DS_Store
+Thumbs.db
+*.log
+
+# --- IDEs ---
+.vscode/
+.idea/
+
+# --- Temporary Slides Files ---
+.nbconvert_post_serve.lock
